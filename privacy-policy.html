@@ -23,17 +23,17 @@
 </header>
 <main class="wrap policy policy-main">
   <h1>Facet Launcher Privacy Policy</h1>
-  <p class="updated">Last updated: November 25, 2026</p>
+  <p class="updated">Last updated: December 2, 2026</p>
 
   <div class="summary">
-    <strong>In short:</strong> Facet Launcher has no accounts, no ads, no analytics, and no third-party tracking. Nothing you do in the app - your apps, contacts, calendar, usage patterns, notifications, or settings - ever leaves your device. The only exceptions are two optional features: weather, which is off until you turn it on and then sends a rounded, approximate location to a weather service to get your forecast (see "Weather" below), and Daily photos on the wallpaper screen, which asks Microsoft for photos when you open it (see "Daily photos" below).
+    <strong>In short:</strong> Facet Launcher has no accounts, no ads, no analytics, and no third-party tracking. Nothing you do in the app - your apps, contacts, calendar, usage patterns, notifications, or settings - ever leaves your device. The only exceptions are two optional features: weather, which is off until you turn it on and then sends a rounded, approximate location to a weather service to get your forecast (see "Weather" below), and Daily photos on the wallpaper screen, which asks photo services for photos when you open it (see "Daily photos" below).
   </div>
 
   <h2>What this app is</h2>
   <p>Facet Launcher is a home-screen launcher for Android. It replaces your phone's default home screen with app organization, a clock, and calendar widgets, all customizable through facets.</p>
 
   <h2>Data collection and transmission</h2>
-  <p>Facet Launcher has no server, backend, or cloud component of its own. It requests the <code>INTERNET</code> permission for two optional features only: weather, described under "Weather" below, and Daily photos, described under "Daily photos" below. While weather is off and you have not opened Daily photos or turned on Daily wallpaper, the app makes no network requests. Every other feature runs entirely on your device.</p>
+  <p>Facet Launcher has no accounts and keeps none of your data on a server. It requests the <code>INTERNET</code> permission for two optional features only: weather, described under "Weather" below, and Daily photos, described under "Daily photos" below. While weather is off and you have not opened Daily photos or turned on Daily wallpaper, the app makes no network requests. Every other feature runs entirely on your device.</p>
 
   <h2>Permissions the app uses, and why</h2>
   <ul>
@@ -65,17 +65,18 @@
   <p>Weather data is provided by MET Norway under the CC BY 4.0 license.</p>
 
   <h2>Daily photos</h2>
-  <p>On the wallpaper screen, "Daily photos" lets you pick a wallpaper from Bing's photo of the day and Windows Spotlight. It is optional and makes no request until you open it (or turn on Daily wallpaper). When you do:</p>
+  <p>On the wallpaper screen, "Daily photos" lets you pick a wallpaper from Bing's photo of the day, Windows Spotlight and Unsplash. It is optional and makes no request until you open it (or turn on Daily wallpaper). When you do:</p>
   <ul>
     <li><strong>Photo lists.</strong> The app asks Microsoft, over HTTPS, for the photo lists: Bing's from <code>www.bing.com</code> and Windows Spotlight's from <code>fd.api.iris.microsoft.com</code>. The request contains a two-letter country code and a language, both taken from your phone's region and language settings, the app's name and version, and, as with any web request, your device's IP address. There is no account, and the app sends no identifier of you or your device.</li>
     <li><strong>Pictures.</strong> Small previews of the photos come from the same Microsoft hosts (<code>www.bing.com</code> and <code>res.public.onecdn.static.microsoft</code>). The full-size photo is downloaded only when you tap it, or, if you turn on Daily wallpaper, once a day to set as your wallpaper.</li>
+    <li><strong>Unsplash.</strong> The Unsplash tab shows photos from Unsplash, listed through a service we operate. When you set one as your wallpaper, the app confirms with Google Play that the request comes from the genuine app, and the photo's use is reported to Unsplash, as its terms require. None of these requests contains an account or an identifier of you, and, as with any web request, your device's IP address is visible to the services involved.</li>
     <li><strong>Daily wallpaper.</strong> If you turn it on, the first time you open Facet each day it makes the same requests and downloads one photo, over Wi-Fi only unless you allow mobile data, and not in Battery Saver. It never starts in the background.</li>
-    <li><strong>Stored on your device.</strong> The lists and previews, and any full-size photo you open, are kept in the app's cache for as long as the photo is still in the current list, so reopening the screen or the same photo makes no new request. Photos belong to their photographers and agencies and are shown with their credit. Microsoft's own terms and privacy statement apply to its services.</li>
+    <li><strong>Stored on your device.</strong> The lists and previews, and any full-size photo you open, are kept in the app's cache for as long as the photo is still in the current list (a full-size Unsplash photo is kept for the day you opened it), so reopening the screen or the same photo makes no new request. Photos belong to their photographers and agencies and are shown with their credit. Microsoft's, Unsplash's and Google's own terms and privacy statements apply to their services.</li>
     <li><strong>Turning it off:</strong> do not open Daily photos, or turn Daily wallpaper off, and none of the above happens.</li>
   </ul>
 
   <h2>Data storage</h2>
-  <p>Your settings, facets, dock and favorites layout, widget placements, and facet automation rules are stored in a local database on your device, using Android's standard app-private storage. This data is not accessible to other apps and is not transmitted anywhere. The weather feature's stored forecast lives in the same place, and the Daily photos lists, previews and any full-size photo you opened are kept in the app's cache while the photo is in the current list. Uninstalling Facet Launcher removes it, following normal Android behavior.</p>
+  <p>Your settings, facets, dock and favorites layout, widget placements, and facet automation rules are stored in a local database on your device, using Android's standard app-private storage. This data is not accessible to other apps and is not transmitted anywhere. The weather feature's stored forecast lives in the same place, and the Daily photos lists, previews and any full-size photo you opened are kept in the app's cache while the photo is in the current list (a full-size Unsplash photo for the day you opened it). Uninstalling Facet Launcher removes it, following normal Android behavior.</p>
 
   <h2>App Vault</h2>
   <p>The App Vault is an optional list of apps you hide behind a 4-digit PIN. The list of hidden apps and a scrambled (salted, hashed) form of your PIN are kept in app-private storage on your phone, with the hash made using a key held by Android's secure hardware where the phone has it. They are never transmitted, and they are left out of Android's own backups, device transfers and the app's backup file, so a restored phone starts with no vault. The PIN only hides apps inside Facet Launcher: the apps stay installed and can still be opened from other launchers.</p>
@@ -84,7 +85,7 @@
   <p>If you use the app's backup feature, it creates a JSON file containing your settings and layout, which you choose where to save using Android's own file picker (for example, to your device storage or a cloud storage app you've installed). Facet Launcher does not upload this file anywhere itself. Where it ends up is entirely controlled by you, through the system file picker.</p>
 
   <h2>Third parties</h2>
-  <p>Facet Launcher does not integrate any third-party analytics, advertising, or crash-reporting services. The outside services involved are Google Play, if you choose to buy Facet Pro, only if you turn weather on, MET Norway for the forecast and your phone's own geocoding service for place names, and only if you open Daily photos, Microsoft for the photos. Nothing else leaves your device, so no other data is shared with any third party.</p>
+  <p>Facet Launcher does not integrate any third-party analytics, advertising, or crash-reporting services. The outside services involved are Google Play, if you choose to buy Facet Pro, only if you turn weather on, MET Norway for the forecast and your phone's own geocoding service for place names, and only if you open Daily photos, Microsoft and Unsplash for the photos, and Google Play to confirm the app is genuine when you set an Unsplash photo. Nothing else leaves your device, so no other data is shared with any third party.</p>
   <p>If a search in the app drawer finds nothing and you tap "Search Play Store", the words you typed are handed to the Play Store app to search with (or to another app store, or your browser for Google Play's website, if there is no Play Store). That app handles the search under its own privacy policy. Facet Launcher sends nothing itself.</p>
 
   <h2>Children's privacy</h2>
